@@ -19,7 +19,7 @@
     "@vitest/coverage-v8": "^5.1.2",
     "happy-dom": "^20.13.1",
     "typescript": "^7.0.2",
-    "vite": "^8.4.0",
+    "vite": "^8.4.1",
     "vitest": "^4.1.11"
   }
 }
